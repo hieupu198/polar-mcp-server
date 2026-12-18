@@ -6,7 +6,7 @@ compatibility_flags = ["nodejs_compat"]
 # KV Namespace for OAuth state and tokens
 [[kv_namespaces]]
 binding = "OAUTH_KV"
-id = "f295c6cf7bda4e66bc74377ec8945969"
+id = "0f340f5084f54983b0689b661dc2000a"
 
 # Durable Objects for MCP sessions
 [durable_objects]
