@@ -21,7 +21,7 @@ new_sqlite_classes = ["MyMCP"]
 # wrangler secret put POLAR_CLIENT_SECRET
 
 [vars]
-# Non-sensitive variables can go here
+eccafa30-d2bd-486b-847c-71a34edddd92 = "99567d6b-f97e-4d81-adc9-d81c86924a81"
 
 # Development settings
 [env.dev]
