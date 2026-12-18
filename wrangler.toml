@@ -1,4 +1,4 @@
-name = "polar-mcp-server"
+name = "polar-evanhieuhoang"
 main = "src/worker.ts"
 compatibility_date = "2024-12-01"
 compatibility_flags = ["nodejs_compat"]
@@ -6,7 +6,7 @@ compatibility_flags = ["nodejs_compat"]
 # KV Namespace for OAuth state and tokens
 [[kv_namespaces]]
 binding = "OAUTH_KV"
-id = "1986c08548ae49278a3c6d93c36c38ec"
+id = "f295c6cf7bda4e66bc74377ec8945969"
 
 # Durable Objects for MCP sessions
 [durable_objects]
